@@ -270,3 +270,196 @@ blockquote p {
         margin: 10px 24px 24px 24px;
     }
 }
+/* ==========================================================
+GULICHA RESTAURANT - MENU PAGE
+Matching the Modern Homepage Design
+========================================================== */
+
+/* 1. Base Reset */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  }
+
+body.menu-page {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #fcf8f2;
+color: #2c1b12;
+line-height: 1.7;
+max-width: 900px;
+margin: 40px auto;
+padding: 0 0 40px 0;
+border-radius: 20px;
+box-shadow: 0 12px 35px rgba(44, 27, 18, 0.08);
+}
+
+/* 2. Restaurant Heading */
+.menu-page h1 {
+padding: 140px 50px 40px;
+margin-bottom: 35px;
+color: #fbf6ef;
+font-family: Georgia, 'Times New Roman', serif;
+font-size: 3.2rem;
+text-align: left;
+border-bottom: 6px solid #b84a27;
+
+background-image:
+    linear-gradient(to bottom, rgba(44, 27, 18, 0.3), rgba(44, 27, 18, 0.8)),
+    url('vibrant-culturally-rich-scene-depicts-traditional-ethiopian-meal-served-large-woven-platter-featuring-injera-bread-409284779.webp');
+
+background-size: cover;
+background-position: center 35%;
+text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+
+}
+
+/* 3. Menu Navigation */
+.menu-navigation {
+padding: 0 40px;
+margin-bottom: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.menu-navigation b {
+font-family: Georgia, 'Times New Roman', serif;
+font-size: 1.8rem;
+color: #2c1b12;
+}
+
+.menu-page a {
+display: inline-block;
+    background-color: #b84a27;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px 24px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(184, 74, 39, 0.4);
+    transition: 0.25s;
+}
+
+.menu-page a:hover {
+    background-color: #9a3719;
+    transform: translateY(-2px);
+}
+
+/* 4. Order Button */
+.menu-page table a {
+display: inline-block;
+background-color: #b84a27;
+color: #ffffff;
+padding: 10px 24px;
+border-radius: 8px;
+box-shadow: 0 4px 15px rgba(184, 74, 39, 0.3);
+transition: 0.25s;
+}
+
+.menu-page table a:hover {
+background-color: #9a3719;
+transform: translateY(-2px);
+}
+
+/* 5. Menu Table */
+.menu-page table {
+width: calc(100% - 80px);
+margin: 0 40px 40px;
+border-collapse: separate;
+border-spacing: 0;
+background-color: #ffffff;
+border: 1px solid #e6d5be;
+border-radius: 16px;
+overflow: hidden;
+box-shadow: 0 6px 20px rgba(44, 27, 18, 0.03);
+}
+
+/* Table Header */
+.menu-page th {
+background-color: #2c1b12;
+color: #fbf6ef;
+padding: 18px;
+font-family: Georgia, 'Times New Roman', serif;
+font-size: 1.1rem;
+text-align: center;
+}
+
+/* Table Cells */
+.menu-page td {
+padding: 15px;
+text-align: center;
+border-bottom: 1px solid #e6d5be;
+color: #4a3425;
+font-size: 0.98rem;
+}
+
+/* Food Images */
+.menu-page td img {
+width: 100px;
+height: 100px;
+object-fit: cover;
+border-radius: 10px;
+border: 2px solid #e6d5be;
+transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.menu-page td img:hover {
+transform: scale(1.08);
+box-shadow: 0 5px 15px rgba(44, 27, 18, 0.15);
+}
+
+/* Alternating Table Rows */
+.menu-page tr:nth-child(even) {
+background-color: #fcf8f2;
+}
+
+.menu-page tr:hover {
+background-color: #fdf0cc;
+}
+
+/* Last Row Border */
+.menu-page tr:last-child td {
+border-bottom: none;
+}
+
+/* 6. Responsive Mobile Design */
+@media (max-width: 768px) {
+body.menu-page {
+margin: 0;
+border-radius: 0;
+width: 100%;
+}
+
+.menu-page h1 {
+    padding: 100px 24px 30px;
+    font-size: 2.3rem;
+}
+
+.menu-navigation {
+    padding: 0 24px;
+}
+
+.menu-page table {
+    width: calc(100% - 32px);
+    margin: 0 16px 30px;
+}
+
+.menu-page th,
+.menu-page td {
+    padding: 10px 6px;
+    font-size: 0.85rem;
+}
+
+.menu-page td img {
+    width: 75px;
+    height: 75px;
+}
+
+.menu-navigation b {
+    font-size: 1.5rem;
+}
+
+}
